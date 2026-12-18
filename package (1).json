@@ -1,0 +1,12 @@
+{
+  "name": "giveaway-bot",
+  "version": "2.0.0",
+  "description": "Telegram userbot: быстрые комментарии под постами раздач (Gemini Flash-Lite + память заданий)",
+  "main": "giveaway-bot.js",
+  "scripts": {
+    "start": "node giveaway-bot.js",
+    "selftest": "node giveaway-bot.js --selftest"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "telegram": "^2.26.0" }
+}
